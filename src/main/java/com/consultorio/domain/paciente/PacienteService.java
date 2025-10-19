@@ -26,6 +26,9 @@ public class PacienteService {
         paciente.setRg(dto.getRg());
         paciente.setDataNascimento(dto.getDataNascimento());
         paciente.setSexo(dto.getSexo());
+        paciente.setNaturalidade(dto.getNaturalidade());
+        paciente.setNacionalidade(dto.getNacionalidade());
+        paciente.setEstadoCivil(dto.getEstadoCivil());
         paciente.setTelefone(dto.getTelefone());
         paciente.setCelular(dto.getCelular());
         paciente.setEmail(dto.getEmail());
@@ -35,8 +38,21 @@ public class PacienteService {
         paciente.setConvenio(dto.getConvenio());
         paciente.setNumeroInscricaoConvenio(dto.getNumeroInscricaoConvenio());
         paciente.setResponsavelNome(dto.getResponsavelNome());
+        paciente.setResponsavelRg(dto.getResponsavelRg());
+        paciente.setResponsavelCpf(dto.getResponsavelCpf());
         paciente.setResponsavelTelefone(dto.getResponsavelTelefone());
+        paciente.setResponsavelCelular(dto.getResponsavelCelular());
         paciente.setResponsavelEmail(dto.getResponsavelEmail());
+        paciente.setResponsavelEstadoCivil(dto.getResponsavelEstadoCivil());
+        paciente.setIndicadoPor(dto.getIndicadoPor());
+        paciente.setCirurgiaoDentistaAnterior(dto.getCirurgiaoDentistaAnterior());
+        paciente.setDataAtendimentoAnterior(dto.getDataAtendimentoAnterior());
+        paciente.setConjugeNome(dto.getConjugeNome());
+        paciente.setConjugeRg(dto.getConjugeRg());
+        paciente.setConjugeCpf(dto.getConjugeCpf());
+        paciente.setConjugeTelefone(dto.getConjugeTelefone());
+        paciente.setConjugeCelular(dto.getConjugeCelular());
+        paciente.setConjugeEmail(dto.getConjugeEmail());
 
         repository.save(paciente);
         return new PacienteResponseDTO(paciente);
@@ -65,6 +81,9 @@ public class PacienteService {
         paciente.setRg(dto.getRg());
         paciente.setDataNascimento(dto.getDataNascimento());
         paciente.setSexo(dto.getSexo());
+        paciente.setNaturalidade(dto.getNaturalidade());
+        paciente.setNacionalidade(dto.getNacionalidade());
+        paciente.setEstadoCivil(dto.getEstadoCivil());
         paciente.setTelefone(dto.getTelefone());
         paciente.setCelular(dto.getCelular());
         paciente.setEmail(dto.getEmail());
@@ -74,8 +93,21 @@ public class PacienteService {
         paciente.setConvenio(dto.getConvenio());
         paciente.setNumeroInscricaoConvenio(dto.getNumeroInscricaoConvenio());
         paciente.setResponsavelNome(dto.getResponsavelNome());
+        paciente.setResponsavelRg(dto.getResponsavelRg());
+        paciente.setResponsavelCpf(dto.getResponsavelCpf());
         paciente.setResponsavelTelefone(dto.getResponsavelTelefone());
+        paciente.setResponsavelCelular(dto.getResponsavelCelular());
         paciente.setResponsavelEmail(dto.getResponsavelEmail());
+        paciente.setResponsavelEstadoCivil(dto.getResponsavelEstadoCivil());
+        paciente.setIndicadoPor(dto.getIndicadoPor());
+        paciente.setCirurgiaoDentistaAnterior(dto.getCirurgiaoDentistaAnterior());
+        paciente.setDataAtendimentoAnterior(dto.getDataAtendimentoAnterior());
+        paciente.setConjugeNome(dto.getConjugeNome());
+        paciente.setConjugeRg(dto.getConjugeRg());
+        paciente.setConjugeCpf(dto.getConjugeCpf());
+        paciente.setConjugeTelefone(dto.getConjugeTelefone());
+        paciente.setConjugeCelular(dto.getConjugeCelular());
+        paciente.setConjugeEmail(dto.getConjugeEmail());
 
         repository.save(paciente);
         return new PacienteResponseDTO(paciente);
